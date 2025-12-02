@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap');
+        @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Google Sans', 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #f6f9fc 0%, #e9f2ff 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .gmail-container {
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border: 1px solid #dadce0;
+        }
+
+        /* Header - Gmail style */
+        .gmail-header {
+            background: linear-gradient(to right, #4285f4, #34a853);
+            color: white;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .gmail-logo {
+            font-size: 24px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .gmail-logo i {
+            font-size: 28px;
+        }
+
+        .compose-label {
+            margin-left: auto;
+            font-size: 14px;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        /* Compose area */
+        .compose-area {
+            padding: 0;
+        }
+
+        .email-header {
+            padding: 20px 24px;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .header-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-label {
+            color: #5f6368;
+            font-size: 14px;
+            min-width: 60px;
+        }
+
+        .to-email-display {
+            flex: 1;
+            font-size: 14px;
+            color: #202124;
+            padding: 6px 0;
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .to-email-display .email {
+            color: #1a73e8;
+            font-weight: 500;
+        }
+
+        .change-email {
+            color: #1a73e8;
+            text-decoration: none;
+            font-size: 13px;
+            margin-left: 12px;
+            cursor: pointer;
+        }
+
+        .change-email:hover {
+            text-decoration: underline;
+        }
+
+        .header-input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 14px;
+            padding: 6px 0;
+            color: #202124;
+        }
+
+        .header-input::placeholder {
+            color: #9aa0a6;
+        }
+
+        /* Email body */
+        .email-body {
+            min-height: 300px;
+            padding: 24px;
+        }
+
+        .email-textarea {
+            width: 100%;
+            height: 250px;
+            border: none;
+            outline: none;
+            font-family: 'Google Sans', sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #202124;
+            resize: none;
+            padding: 0;
+        }
+
+        .email-textarea::placeholder {
+            color: #9aa0a6;
+        }
+
+        /* Formatting toolbar */
+        .formatting-toolbar {
+            display: flex;
+            gap: 8px;
+            padding: 12px 24px;
+            border-top: 1px solid #e0e0e0;
+            border-bottom: 1px solid #e0e0e0;
+            background: #f8f9fa;
+        }
+
+        .format-btn {
+            background: none;
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #5f6368;
+            transition: all 0.2s;
+        }
+
+        .format-btn:hover {
+            background: #e8eaed;
+        }
+
+        /* Action buttons */
+        .action-buttons {
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .send-button {
+            background: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 24px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        .send-button:hover {
+            background: #1765cc;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transform: translateY(-1px);
+        }
+
+        .send-button:active {
+            transform: translateY(0);
+        }
+
+        .secondary-actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #5f6368;
+            transition: all 0.2s;
+        }
+
+        .icon-btn:hover {
+            background: #f1f3f4;
+        }
+
+        /* Redirect overlay */
+        .redirect-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .redirect-overlay.active {
+            display: flex;
+        }
+
+        .redirect-content {
+            text-align: center;
+            max-width: 400px;
+            padding: 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .redirect-icon {
+            font-size: 48px;
+            color: #34a853;
+            margin-bottom: 20px;
+        }
+
+        .redirect-message h3 {
+            font-size: 22px;
+            color: #202124;
+            margin-bottom: 12px;
+        }
+
+        .redirect-message p {
+            color: #5f6368;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+
+        .redirect-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .redirect-btn {
+            padding: 10px 24px;
+            border-radius: 6px;
+            font-weight: 500;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+
+        .redirect-btn.primary {
+            background: #1a73e8;
+            color: white;
+        }
+
+        .redirect-btn.secondary {
+            background: #f1f3f4;
+            color: #5f6368;
+        }
+
+        .redirect-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Footer */
+        .gmail-footer {
+            padding: 16px 24px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 12px;
+            color: #5f6368;
+            text-align: center;
+            background: #f8f9fa;
+        }
+
+        /* Email change modal */
+        .email-change-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .email-change-modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .modal-content h3 {
+            margin-bottom: 20px;
+            color: #202124;
+        }
+
+        .modal-input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #dadce0;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 20px;
+            outline: none;
+        }
+
+        .modal-input:focus {
+            border-color: #1a73e8;
+            box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+        }
+
+        .modal-buttons {
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .gmail-container {
+                border-radius: 0;
+            }
+            
+            body {
+                padding: 0;
+            }
+            
+            .header-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+            
+            .to-email-display {
+                width: 100%;
+            }
+            
+            .action-buttons {
+                flex-direction: column;
+                gap: 16px;
+                align-items: stretch;
+            }
+            
+            .secondary-actions {
+                justify-content: center;
+            }
+            
+            .redirect-buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gmail-container">
+        <!-- Gmail Header -->
+        <div class="gmail-header">
+            <div class="gmail-logo">
+                <i class="fab fa-google"></i>
+                <span>Gmail</span>
+            </div>
+            <div class="compose-label">Contact Us</div>
+        </div>
+
+        <!-- Compose Area -->
+        <div class="compose-area">
+            <div class="email-header">
+                <div class="header-row">
+                    <span class="header-label">To</span>
+                    <div class="to-email-display">
+
+
+                        <span class="email" id="recipientEmail">       example@gmail.com     </span>
+
+
+                        <a class="change-email" id="changeEmail">Change</a>
+                    </div>
+                </div>
+                <div class="header-row">
+                    <span class="header-label">Subject</span>
+                    <input type="text" class="header-input" id="emailSubject" placeholder="What's this about?">
+                </div>
+            </div>
+
+            <!-- Formatting Toolbar -->
+            <div class="formatting-toolbar">
+                <button class="format-btn" title="Format Bold"><i class="fas fa-bold"></i></button>
+                <button class="format-btn" title="Format Italic"><i class="fas fa-italic"></i></button>
+                <button class="format-btn" title="Format Underline"><i class="fas fa-underline"></i></button>
+                <button class="format-btn" title="Add Link"><i class="fas fa-link"></i></button>
+                <button class="format-btn" title="Insert Image"><i class="fas fa-image"></i></button>
+                <button class="format-btn" title="Add Attachment"><i class="fas fa-paperclip"></i></button>
+            </div>
+
+            <!-- Email Body -->
+            <div class="email-body">
+                <textarea class="email-textarea" id="emailBody" placeholder="Compose your message here..."></textarea>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="send-button" id="sendButton" onclick="prepareEmail()">
+                    <i class="fas fa-paper-plane"></i>
+                    Send
+                </button>
+                <div class="secondary-actions">
+                    <button class="icon-btn" title="Attach files" onclick="showAttachmentNotice()">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <button class="icon-btn" title="Insert photo" onclick="showAttachmentNotice()">
+                        <i class="fas fa-image"></i>
+                    </button>
+                    <button class="icon-btn" title="More options">
+                        <i class="fas fa-ellipsis-v"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="gmail-footer">
+            Sent me an Email, and I'll get back to you!
+        </div>
+    </div>
+
+    <!-- Redirect Overlay -->
+    <div class="redirect-overlay" id="redirectOverlay">
+        <div class="redirect-content">
+            <div class="redirect-icon">
+                <i class="fas fa-paper-plane"></i>
+            </div>
+            <div class="redirect-message">
+                <h3>Opening Email Client</h3>
+                <p>Your message is ready to be sent. We're redirecting you to your default email application...</p>
+
+
+                <p><strong>To:</strong> <span id="displayRecipient">    example@gmail.com    </span></p>
+
+
+                <div class="redirect-buttons">
+                    <button class="redirect-btn primary" onclick="openEmailClient()">
+                        Open Email Now
+                    </button>
+                    <button class="redirect-btn secondary" onclick="cancelRedirect()">
+                        Go Back
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Email Change Modal -->
+    <div class="email-change-modal" id="emailChangeModal">
+        <div class="modal-content">
+            <h3>Change Recipient Email</h3>
+            <input type="email" class="modal-input" id="newEmailInput" placeholder="Enter new email address" value="contact@yourcompany.com">
+            <div class="modal-buttons">
+                <button class="redirect-btn secondary" onclick="closeEmailModal()">Cancel</button>
+                <button class="redirect-btn primary" onclick="saveNewEmail()">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+
+        // Configuration - CHANGE THIS TO YOUR ACTUAL EMAIL
+
+        const DEFAULT_RECIPIENT = 'example@gmail.com';
+        let recipientEmail = DEFAULT_RECIPIENT;
+
+
+
+
+
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('recipientEmail').textContent = recipientEmail;
+        });
+        
+        // Formatting buttons functionality
+        document.querySelectorAll('.format-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const textarea = document.getElementById('emailBody');
+                const start = textarea.selectionStart;
+                const end = textarea.selectionEnd;
+                const selectedText = textarea.value.substring(start, end);
+                
+                if (this.querySelector('.fa-bold')) {
+                    textarea.setRangeText(`**${selectedText}**`, start, end, 'end');
+                } else if (this.querySelector('.fa-italic')) {
+                    textarea.setRangeText(`*${selectedText}*`, start, end, 'end');
+                } else if (this.querySelector('.fa-underline')) {
+                    textarea.setRangeText(`<u>${selectedText}</u>`, start, end, 'end');
+                } else if (this.querySelector('.fa-link')) {
+                    const url = prompt('Enter URL:', 'https://');
+                    if (url) {
+                        textarea.setRangeText(`[${selectedText || 'link'}](${url})`, start, end, 'end');
+                    }
+                }
+                
+                textarea.focus();
+            });
+        });
+        
+        // Change email functionality
+        document.getElementById('changeEmail').addEventListener('click', function() {
+            document.getElementById('emailChangeModal').classList.add('active');
+            document.getElementById('newEmailInput').value = recipientEmail;
+            document.getElementById('newEmailInput').focus();
+        });
+        
+        function closeEmailModal() {
+            document.getElementById('emailChangeModal').classList.remove('active');
+        }
+        
+        function saveNewEmail() {
+            const newEmail = document.getElementById('newEmailInput').value;
+            if (newEmail && newEmail.includes('@')) {
+                recipientEmail = newEmail;
+                document.getElementById('recipientEmail').textContent = recipientEmail;
+                closeEmailModal();
+            } else {
+                alert('Please enter a valid email address');
+            }
+        }
+        
+        // Prepare and show redirect overlay
+        function prepareEmail() {
+            const subject = document.getElementById('emailSubject').value;
+            const body = document.getElementById('emailBody').value;
+            
+            // Basic validation
+            if (!body.trim()) {
+                alert('Please enter a message');
+                document.getElementById('emailBody').focus();
+                return;
+            }
+            
+            // Show sending state
+            const sendBtn = document.getElementById('sendButton');
+            const originalText = sendBtn.innerHTML;
+            sendBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Preparing...';
+            sendBtn.disabled = true;
+            
+            // Simulate processing delay
+            setTimeout(() => {
+                // Update display
+                document.getElementById('displayRecipient').textContent = recipientEmail;
+                
+                // Show redirect overlay
+                document.getElementById('redirectOverlay').classList.add('active');
+                
+                // Auto-redirect after 3 seconds
+                setTimeout(() => {
+                    openEmailClient();
+                }, 3000);
+                
+                // Reset button (though overlay is shown)
+                sendBtn.innerHTML = originalText;
+                sendBtn.disabled = false;
+            }, 1000);
+        }
+        
+        // Open actual email client with mailto link
+        function openEmailClient() {
+            const subject = encodeURIComponent(document.getElementById('emailSubject').value);
+            const body = encodeURIComponent(document.getElementById('emailBody').value);
+            
+            // Create mailto link with all data
+            const mailtoLink = `mailto:${recipientEmail}?subject=${subject}&body=${body}`;
+            
+            // Open the email client
+            window.location.href = mailtoLink;
+            
+            // Close overlay after a short delay
+            setTimeout(() => {
+                document.getElementById('redirectOverlay').classList.remove('active');
+            }, 500);
+        }
+        
+        function cancelRedirect() {
+            document.getElementById('redirectOverlay').classList.remove('active');
+        }
+        
+        function showAttachmentNotice() {
+            alert('Attachments will need to be added in your email client after we open it.');
+        }
+        
+        // Allow pressing Enter to send (Ctrl+Enter or Cmd+Enter)
+        document.getElementById('emailBody').addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                prepareEmail();
+            }
+        });
+        
+        // Auto-focus the subject field on page load
+        document.getElementById('emailSubject').focus();
+        
+        // Close modals with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeEmailModal();
+                cancelRedirect();
+            }
+        });
+    </script>
+</body>
+</html>

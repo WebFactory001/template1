@@ -1,0 +1,47 @@
+
+   WOULD RECOMMEND DOING THE GITHUB PAGE FIRST!
+   IF ALREADY DONE WITH THE GITHUB PAGE, PROCEED!!
+
+
+    ============================================
+    INSTRUCTIONS FOR CUSTOMIZING THIS PAGE:
+    ============================================
+    
+    1. PROFILE PICTURE:
+       - Save your profile picture as "profile.png" in the same folder as this HTML file
+       - The image MUST be named exactly "profile.png" (all lowercase)
+       - It MUST be a .png file format
+       - Find line with: <img src="profile.png"
+    
+    2. YOUR NAME:
+       - Find: <h1>Your Name</h1>
+       - Replace "Your Name" with your actual name
+    
+    3. YOUR HEADLINE/TITLE:
+       - Find: <p class="subtitle">Senior Software Engineer | Tech Leader | Innovation Driver</p>
+       - Replace the text with your professional headline
+    
+    4. LINKEDIN PROFILE LINK:
+       - Find: href="https://linkedin.com/in/yourusername"
+       - Replace "yourusername" with your actual LinkedIn username
+    
+    5. ADDING/EDITING EXPERIENCE:
+       - Scroll down to the "experience-grid" section
+       - Each job is contained in a <div class="experience-card">...</div>
+       - To ADD a new job: Copy an entire experience-card section and paste it
+       - To EDIT a job: Change the text inside the tags
+       
+       For each experience card, edit:
+       - <h3 class="job-title">Your Job Title</h3>
+       - <p class="company-name">Company Name</p>
+       - <p class="duration">Start Date - End Date</p>
+       - <p class="job-description">Your job description here</p>
+       
+    6. SKILLS TAGS:
+       - Find: <span class="skill-tag">Skill Name</span>
+       - Replace "Skill Name" with your actual skill
+       - To ADD more skills: Copy a line like <span class="skill-tag">Skill</span> and paste below
+       - To REMOVE skills: Delete the entire <span class="skill-tag">...</span> line
+       - To REMOVE all skills for a job: Delete the entire <div class="skills-tags">...</div> section
+    
+    ============================================

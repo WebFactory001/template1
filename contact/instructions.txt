@@ -1,0 +1,6 @@
+Instructions:
+
+replace every    example@gmail.com    to your own  mail-ID.
+
+for easier visibility, every there are blank spaces before and after the example
+ mail id, just like the one you see above!

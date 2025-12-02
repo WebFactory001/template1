@@ -1,0 +1,24 @@
+WHAT IS THIS: 
+=============== 
+this is a cool windows themed template for a portfolio. consists all necessary 
+pages like github, linkedin, mail and resume. all the html files were typed in 
+notepad. but for customising the files to your need, we recommend using a colour 
+coded html editor to make your life easier. In case other editors don't support 
+the files, notepad will surely do!  
+
+GUIDANCES:
+=============================
+1. Don't madify the index.html file to great extends if not an experienced
+   Javascript programmer
+2. Since you are patient enough to read this user-guide, we recommend YOU to 
+   read every text file you find in these folders as you go with the flow of
+   your portfolio customization.
+3. Visit the index.html file once before starting customizations, it'll help
+   you know better what to customise.
+4. Each of the folders have a instruction.txt file which will instruct you
+   through your customization. 
+5. In case you mess up, and don't have coding experience, we recommend you to 
+   download the files from github and start over again
+==============================
+
+THANK YOU FOR CHOOSING WEBFACTORY. HOPE YOU LIKE OUR PRODUCT!

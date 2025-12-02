@@ -1,0 +1,6 @@
+instructions:
+
+attach your   resume.pdf   file in this folder named exactly as "resume" 
+and with .pdf extention only. 
+
+after attaching it should be visible on opening the resume app in the main UI.

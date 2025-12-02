@@ -1,0 +1,52 @@
+
+INSTRUCTIONS:
+=============
+many of the instructions are written inside the code itself as coments
+
+
+INSTRUCTIONS RELATED TO PROFILE PIC:
+====================================
+attach your profile pic similar to one in the github profile in this folder. 
+the image must be named:   profile.png
+and it should be a .png file!
+
+
+
+
+INSTRUCTIONS NOT WRITTEN INSIDE THE CODE:
+========================================
+in the project section which allows simply copy pasting of the part :
+
+
+		 <div class="project-card">
+                    <h3 class="project-title">Awesome Project 1</h3>
+                    <p class="project-description">
+
+                        A modern web application built with cutting-edge technologies. Features real-time updates and a beautiful user interface.
+                    
+		    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">    React      </span>
+                        <span class="tech-tag">    Node.js    </span>
+                        <span class="tech-tag">    MongoDB    </span>
+                    </div>
+                </div>
+
+
+
+can be easily updated. the text part
+ " A modern web application built with cutting-edge t........."
+can be re-written as desired. 
+
+also the tool/language names like "React" , "Node.js" , "MongoDB" can also be re-written as desired.
+If the tools are not to be mentioned entirely, then remove this section:
+
+                        <span class="tech-tag">    React      </span>
+                        <span class="tech-tag">    Node.js    </span>
+                        <span class="tech-tag">    MongoDB    </span>
+
+otherwise, if more tools are to be added, then add one of these line just after the others
+
+ 			<span class="tech-tag">    MongoDB    </span>
+
+
